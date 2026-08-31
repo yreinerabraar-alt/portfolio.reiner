@@ -40,7 +40,7 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: black;
+    color: rgb(24, 23, 23);
     margin: 0.5rem;
     padding: 0.5rem;
     border-radius: 5px;
@@ -415,5 +415,18 @@ nav a:hover {
 
 /* contact section */
 #contact {
-    padding:clamp(2rem, 5vw, 4rem) 2rem;
+    padding: clamp(2rem, 8vw, 5rem);
+    background-color: gainsboro;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+
+.item a{
+    text-decoration: none;
+    color: rgb(22, 21, 21);
+    gap: 1rem;
 }
