@@ -205,14 +205,6 @@ nav a:hover {
     box-shadow: 0.4px 0 18px rgba(0, 0, 0, 0.5);
 }
 
-.card {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 2rem;
-    justify-content: center;
-}
-
 .profile-info {
     text-align: center;
 }
@@ -263,6 +255,39 @@ nav a:hover {
     color: black;
     transform: scale(1.1);
 }
+
+/* contact section */
+#contact {
+    padding: clamp(2rem, 8vw, 5rem);
+    background-color: gainsboro;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.contact-card {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 70%;
+
+}
+
+
+.contact-item a{
+    text-decoration: none;
+    color: rgb(22, 21, 21);
+    gap: 1rem;
+    border: 2px solid gray;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+
 
 /* responsive */
 @media (max-width: 768px) {
@@ -327,9 +352,14 @@ nav a:hover {
         margin-bottom: 0.8rem;
         text-align: center;
     }
+
+    #contact {
+        flex-direction: column;
+        padding: 3rem 1rem;
+    }
 }
 
-@media (max-width: 480px) {
+@media screen and (max-width: 480px) {
     .menu {
         padding: 0.8rem;
         flex-direction: column;
@@ -411,22 +441,16 @@ nav a:hover {
         width: 100%;
         box-sizing: border-box;
     }
-}
 
-/* contact section */
-#contact {
-    padding: clamp(2rem, 8vw, 5rem);
-    background-color: gainsboro;
-    justify-content: center;
-    align-items: center;
-    display: flex;
-    flex-direction: row;
-    gap: 2rem;
-}
+    #contact {
+        flex-direction: column;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .contact-card {
+        flex-direction: column;
+    }
 
 
-.item a{
-    text-decoration: none;
-    color: rgb(22, 21, 21);
-    gap: 1rem;
 }
